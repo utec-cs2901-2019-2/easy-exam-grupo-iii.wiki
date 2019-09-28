@@ -14,6 +14,8 @@ Students that are looking for better ways to study and practice a certain subjec
 
 ### Functional
 
+- The EasyExam platform will generate an exam.
+
 ### Non-Functional
 
 - Response time for Exam Creation lower than 4 seconds
@@ -27,7 +29,7 @@ Students that are looking for better ways to study and practice a certain subjec
 
 ## User Stories
 
-[Link to project board](https://github.com/utec-cs2901-2019-2/easy-exam-grupo-iii/projects/1)
+[Project Board](https://github.com/utec-cs2901-2019-2/easy-exam-grupo-iii/projects/1)
 
 ## Use Case
 
