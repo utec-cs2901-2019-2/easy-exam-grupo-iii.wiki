@@ -27,6 +27,12 @@ Students that are looking for better ways to study and practice a certain subjec
 
 ## Features 
 
+- User management
+- Exam generation
+- Organization
+- Feedback and crowdsourcing
+- Administration of an educational institute
+
 ## User Stories
 
 [Project Board](https://github.com/utec-cs2901-2019-2/easy-exam-grupo-iii/projects/1)
