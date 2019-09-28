@@ -19,6 +19,8 @@
 
 ## User Stories
 
+![link](https://github.com/utec-cs2901-2019-2/easy-exam-grupo-iii/wiki/User-Stories)
+
 ## Use Case
 
 ![](https://github.com/utec-cs2901-2019-2/easy-exam-grupo-iii/blob/master/docs/diagrams/use_cases.png)
