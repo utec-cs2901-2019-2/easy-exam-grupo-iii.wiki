@@ -1,5 +1,7 @@
 ## Introduction
 
+“EasyExam” es una página web que permite generar exámenes y subir problemas. Cuenta con un sistema de usuarios y tiene algunas funcionalidades adicionales.
+
 ## Requirements
 
 ### Functional
