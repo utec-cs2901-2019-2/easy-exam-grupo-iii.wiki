@@ -29,7 +29,7 @@ Students that are looking for better ways to study and practice a certain subjec
 
 - User management
 - Exam generation
-- Organization 
+- Dashboard (Exam organization) 
 - Feedback and crowdsourcing
 - Administration of an educational institute
 
