@@ -15,6 +15,9 @@ Students that are looking for better ways to study and practice a certain subjec
 ### Functional
 
 - The EasyExam platform will generate an exam.
+- The EasyExam platform will let the teacher upload questions.
+- The EasyExam platform will let the teacher upload solutions to questions.
+- The EasyExam platform will have a feedback crowdsourcing for questions and answers.
 
 ### Non-Functional
 
