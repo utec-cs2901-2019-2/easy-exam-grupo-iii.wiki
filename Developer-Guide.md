@@ -37,3 +37,5 @@ Students that are looking for better ways to study and practice a certain subjec
 #### examGeneratorLogic
 
 #### Exam Generator
+
+### Interactions between components
