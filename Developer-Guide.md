@@ -18,5 +18,12 @@ Students that are looking for better ways to study and practice a certain subjec
 - Feedback and crowdsourcing
 - Administration of an educational institute
 
-## Design
+## Architecture Design
 
+### Class Diagram
+
+### Architecture Diagram
+
+![](https://github.com/utec-cs2901-2019-2/easy-exam-grupo-iii/blob/dev/docs/diagrams/architecture-diagram.png)
+
+### Components Diagrams
