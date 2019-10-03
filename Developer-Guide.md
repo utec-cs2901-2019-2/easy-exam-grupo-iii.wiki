@@ -37,7 +37,7 @@ Students that are looking for better ways to study and practice a certain subjec
 ![](https://github.com/utec-cs2901-2019-2/easy-exam-grupo-iii/blob/dev/docs/diagrams/api-gateway-class-diagram.png)
 
 #### Exam Generator
-![](https://github.com/utec-cs2901-2019-2/easy-exam-grupo-iii/blob/dev/docs/diagrams/ExamGerator.png)
+![](https://github.com/utec-cs2901-2019-2/easy-exam-grupo-iii/blob/dev/docs/diagrams/exam-generator.png)
 
 ### Interactions between components
 
