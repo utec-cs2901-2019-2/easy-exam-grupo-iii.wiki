@@ -17,10 +17,10 @@ MSS:
 2. EasyExam requests for details of the exam.
 3. Teacher enters the requested details.
 4. EasyExam requests contribution from the Teacher.
-5. Teacher contributes. (UC02)
+5. Teacher <u>contributes (UC02)</u>.
 6. EasyExam gives three questions.
 7. EasyExam asks for validation.
-8. Teacher validates the questions. (UC04)
+8. Teacher <u>validates the questions (UC04)</u>.
 9. EasyExam generates the exam.
 
 Use case ends
@@ -97,6 +97,6 @@ MSS:
 3. EasyExam requests the difficulty of the exam.
 4. Student is given a question.
 5. Student solves the question.
-6. EasyExam requests a feedback of the question. (UC04)
+6. EasyExam <u>requests a feedback of the question (UC04)</u>.
 
 Use case ends
