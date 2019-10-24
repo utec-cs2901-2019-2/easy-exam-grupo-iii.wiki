@@ -4,7 +4,7 @@ A description of a set of sequences of actions, including variants, that a syste
 
 ## Our use cases (textual form)
 
-UC01 Generate exam
+### UC01 Generate exam
 
 Software System: EasyExam
 
@@ -27,7 +27,7 @@ Use case ends
 
 ***
 
-UC02 Contribute
+### UC02 Contribute
 
 Software System: EasyExam
 
@@ -48,7 +48,7 @@ Use case ends
 
 ***
 
-UC03 Register an educational institute
+### UC03 Register an educational institute
 
 Software System: EasyExam
 
@@ -66,7 +66,7 @@ Use case ends
 
 ***
 
-UC04 Validate questions
+### UC04 Validate questions
 
 Software System: EasyExam
 
@@ -83,7 +83,7 @@ Use case ends
 
 ***
 
-UC05 Practice exam
+### UC05 Practice exam
 
 Software System: EasyExam
 
