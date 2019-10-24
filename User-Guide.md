@@ -1,6 +1,15 @@
 ## Introduction
 
-The platform is focused on universities and institutes that look to access and share material with other educational institutions. Initially, this platform will be focused on STEM subjects. There are two categories of users: Teachers and Students. 
+The platform is focused on universities and institutes that look to access and share material with other educational institutions. Initially, this platform will be focused on STEM subjects. There are two categories of users: Teachers and Students.
+
+### Value Proposition
+
+EasyExam makes exam creation more managable through:
+
+- an intuitive interface
+- relevant problem recommendation
+- a powerful indexing engine
+
 
 ### Teacher
 
