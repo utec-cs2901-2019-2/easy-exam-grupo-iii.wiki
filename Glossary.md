@@ -18,10 +18,6 @@ A question designed to develop or train a specific skill or set of skills.
 
 A question in which the statement is clear, but the solution method is not. 
 
-**Problem Set (pset)**
-
-A collection of exercises or problems with the aim of practicing some set of skills. It can be graded, but its intent is not to evaluate students formally but serve as a teaching tool.
-
 **Exam**
 
 A test of student knowledge or skill in a particular subject.
