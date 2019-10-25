@@ -47,6 +47,10 @@ Students that are looking for better ways to study and practice a certain subjec
 
 ![](https://github.com/utec-cs2901-2019-2/easy-exam-grupo-iii/blob/dev/docs/diagrams/exam-generator-class-diagram.png)
 
+#### Question Manager
+
+![](https://github.com/utec-cs2901-2019-2/easy-exam-grupo-iii/blob/dev/docs/diagrams/question-manager-class-diagram.png)
+
 #### UI 
 
 ![](https://github.com/utec-cs2901-2019-2/easy-exam-grupo-iii/blob/dev/docs/diagrams/ui_class_diagram.png)
