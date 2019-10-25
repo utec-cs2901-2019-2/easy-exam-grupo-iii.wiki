@@ -53,4 +53,4 @@ Students that are looking for better ways to study and practice a certain subjec
 
 [Textual form](https://github.com/utec-cs2901-2019-2/easy-exam-grupo-iii/wiki/Use-Cases)
 
-![](https://github.com/utec-cs2901-2019-2/easy-exam-grupo-iii/blob/master/docs/diagrams/use_cases.png)
+![](https://github.com/utec-cs2901-2019-2/easy-exam-grupo-iii/blob/dev/docs/diagrams/use-cases.png)
