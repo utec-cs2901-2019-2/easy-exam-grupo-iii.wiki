@@ -4,7 +4,7 @@ The platform is focused on universities and institutes that look to access and s
 
 ### Teacher
 
-Licensed higher level teachers that are looking for reliable problems andhttps://github.com/utec-cs2901-2019-2/easy-exam-grupo-iii/milestones exercises. *EasyExam* should allow these teachers to explore, store and manage problems and exercises, as well as help them to generate exams and problem sets.
+Licensed higher level teachers that are looking for reliable problems and exercises. *EasyExam* should allow these teachers to explore, store and manage problems and exercises, as well as help them to generate exams and problem sets.
 
 ### Student
 
