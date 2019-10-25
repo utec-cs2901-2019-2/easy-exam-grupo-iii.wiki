@@ -10,7 +10,9 @@ Licensed higher level teachers that are looking for reliable problems and exerci
 
 Students that are looking for better ways to study and practice a certain subject. *EasyExam* will allow these students to generate problem sets and explore problems and exercises so that they can study.
 
-## Features 
+## Features
+
+[Feature Release Plan](https://github.com/utec-cs2901-2019-2/easy-exam-grupo-iii/projects/2)
 
 - User management
 - Exam generation
