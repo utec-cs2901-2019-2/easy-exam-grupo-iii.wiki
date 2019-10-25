@@ -12,13 +12,15 @@ Students that are looking for better ways to study and practice a certain subjec
 
 ## Features
 
-[Feature Release Plan](https://github.com/utec-cs2901-2019-2/easy-exam-grupo-iii/projects/2)
-
 - User management
 - Exam generation
 - Dashboard (Exam organization) 
 - Feedback and crowdsourcing
 - Administration of an educational institute
+
+Links:
+- [Feature Release Plan](https://github.com/utec-cs2901-2019-2/easy-exam-grupo-iii/projects/2)
+- [User stories categorized by Feature](https://github.com/utec-cs2901-2019-2/easy-exam-grupo-iii/wiki/Features)* 
 
 ## Architecture Design
 
