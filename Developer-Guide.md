@@ -22,7 +22,7 @@ Students that are looking for better ways to study and practice a certain subjec
 
 ### Class Diagram
 
-![](https://github.com/utec-cs2901-2019-2/easy-exam-grupo-iii/blob/master/docs/diagrams/easy-exam-class-diagram.png)
+![](https://github.com/utec-cs2901-2019-2/easy-exam-grupo-iii/blob/dev/docs/diagrams/easy-exam-class-diagram.png)
 
 ### Architecture Diagram
 
