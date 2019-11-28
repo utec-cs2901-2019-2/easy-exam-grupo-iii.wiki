@@ -10,13 +10,9 @@ One who attends a valid educational institute.
 
 An official instructor of a valid educational institute.
 
-**Exercise**
+**Question**
 
-A question designed to develop or train a specific skill or set of skills.
-
-**Problem** 
-
-A question in which the statement is clear, but the solution method is not. 
+An exercise or problem designed to develop or train a specific skill. Is the main component of an exam.
 
 **Exam**
 
