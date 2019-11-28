@@ -27,34 +27,34 @@ Students that are looking for better ways to study and practice a certain subjec
 
 ### Class Diagram
 
-![](https://github.com/utec-cs2901-2019-2/easy-exam-grupo-iii/blob/dev/docs/diagrams/easy-exam-class-diagram.png)
+![](https://github.com/utec-cs2901-2019-2/easy-exam-grupo-iii/blob/master/docs/diagrams/easy-exam-class-diagram.png)
 
 ### Architecture Diagram
 
-![](https://github.com/utec-cs2901-2019-2/easy-exam-grupo-iii/blob/dev/docs/diagrams/architecture-diagram.png)
+![](https://github.com/utec-cs2901-2019-2/easy-exam-grupo-iii/blob/master/docs/diagrams/architecture-diagram.png)
 
 ### Components Diagrams
 
 #### API Gateway
 
-![](https://github.com/utec-cs2901-2019-2/easy-exam-grupo-iii/blob/dev/docs/diagrams/api-gateway-class-diagram.png)
+![](https://github.com/utec-cs2901-2019-2/easy-exam-grupo-iii/blob/master/docs/diagrams/api-gateway-class-diagram.png)
 
 #### Auth
 
-![](https://github.com/utec-cs2901-2019-2/easy-exam-grupo-iii/blob/dev/docs/diagrams/auth-class-diagram.png)
+![](https://github.com/utec-cs2901-2019-2/easy-exam-grupo-iii/blob/master/docs/diagrams/auth-class-diagram.png)
 
 #### Exam Generator
 
-![](https://github.com/utec-cs2901-2019-2/easy-exam-grupo-iii/blob/dev/docs/diagrams/exam-generator-class-diagram.png)
+![](https://github.com/utec-cs2901-2019-2/easy-exam-grupo-iii/blob/master/docs/diagrams/exam-generator-class-diagram.png)
 
 #### Question Manager
 
-![](https://github.com/utec-cs2901-2019-2/easy-exam-grupo-iii/blob/dev/docs/diagrams/question-manager-class-diagram.png)
+![](https://github.com/utec-cs2901-2019-2/easy-exam-grupo-iii/blob/master/docs/diagrams/question-manager-class-diagram.png)
 
 ### Interactions between components
 
-![](https://github.com/utec-cs2901-2019-2/easy-exam-grupo-iii/blob/dev/docs/diagrams/login-process.png)
+![](https://github.com/utec-cs2901-2019-2/easy-exam-grupo-iii/blob/master/docs/diagrams/login-process.png)
 
-![](https://github.com/utec-cs2901-2019-2/easy-exam-grupo-iii/blob/dev/docs/diagrams/generate-exam-process.png)
+![](https://github.com/utec-cs2901-2019-2/easy-exam-grupo-iii/blob/master/docs/diagrams/generate-exam-process.png)
 
-![](https://github.com/utec-cs2901-2019-2/easy-exam-grupo-iii/blob/dev/docs/diagrams/rate-process.png)
+![](https://github.com/utec-cs2901-2019-2/easy-exam-grupo-iii/blob/master/docs/diagrams/rate-process.png)
