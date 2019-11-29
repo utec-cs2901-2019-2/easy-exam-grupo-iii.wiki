@@ -35,9 +35,9 @@ Students that are looking for better ways to study and practice a certain subjec
 
 ### Components Diagrams
 
-#### API Gateway
+#### Controllers
 
-![](https://github.com/utec-cs2901-2019-2/easy-exam-grupo-iii/blob/master/docs/diagrams/api-gateway-class-diagram.png)
+![](https://github.com/utec-cs2901-2019-2/easy-exam-grupo-iii/blob/master/docs/diagrams/api-gateway-class-diagram(1).png)
 
 #### Auth
 
@@ -45,7 +45,7 @@ Students that are looking for better ways to study and practice a certain subjec
 
 #### Exam Generator
 
-![](https://github.com/utec-cs2901-2019-2/easy-exam-grupo-iii/blob/master/docs/diagrams/exam-generator-class-diagram.png)
+![](https://github.com/utec-cs2901-2019-2/easy-exam-grupo-iii/blob/master/docs/diagrams/exam-generator-class-diagram(1).png)
 
 #### Question Manager
 
